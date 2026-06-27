@@ -34,6 +34,7 @@ The included `run.sh` script automatically detects if the folder has been moved 
 ## Requirements
 
 - Python 3
+- **Python Dependencies**: Listed in `requirements.txt` (including `PyQt6`). These are automatically installed into a virtual environment if you use `./run.sh`.
 - `pacman-contrib` (for `paccache`)
 - `yay` or `paru` (optional, for AUR cleaning)
 - `archclean` (optional, available in the AUR for deep cleaning)
